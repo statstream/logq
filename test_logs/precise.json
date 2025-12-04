@@ -1,0 +1,20 @@
+{
+    "timestamp": "2025-12-03T02:25:08.674713717Z",
+    "level": "info",
+    "message": "test message 1"
+}
+{
+    "timestamp": "2025-12-03T02:30:08.674713717Z",
+    "level": "error",
+    "message": "test message 2"
+}
+{
+    "timestamp": "2025-12-03T02:35:08.674713717Z",
+    "level": "info",
+    "message": "test message 3"
+}
+{
+    "timestamp": "2025-12-03T02:40:08.674713717Z",
+    "level": "warn",
+    "message": "test message 4"
+}
