@@ -2,6 +2,8 @@
 
 A high-performance command-line tool for filtering JSON log files by time range with optional jq expression filtering. Optimized for speed and minimal memory usage when processing large log files.
 
+> 🤖 **Note**: This tool was vibe-coded using Claude Sonnet 4 - a testament to AI-assisted development!
+
 ## Features
 
 - **⚡ Ultra-fast time-based filtering** - Optimized string parsing avoids JSON parsing when possible
@@ -229,7 +231,7 @@ Error parsing start time: unable to parse time 'invalid-time'. Supported formats
 
 ## License
 
-[Add your license information here]
+Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
 ## Contributing
 
