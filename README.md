@@ -15,6 +15,44 @@ A high-performance command-line tool for filtering JSON log files by time range 
 
 ## Installation
 
+### Download Pre-built Binaries
+
+Download the latest release for your platform from the [GitHub Releases page](https://github.com/statstream/logq/releases):
+
+#### Linux
+
+```bash
+# For 64-bit Linux
+wget https://github.com/statstream/logq/releases/latest/download/logq-linux-amd64
+chmod +x logq-linux-amd64
+sudo mv logq-linux-amd64 /usr/local/bin/logq
+
+# For 32-bit Linux
+wget https://github.com/statstream/logq/releases/latest/download/logq-linux-386
+chmod +x logq-linux-386
+sudo mv logq-linux-386 /usr/local/bin/logq
+```
+
+#### macOS
+
+```bash
+# For Intel Macs
+curl -L https://github.com/statstream/logq/releases/latest/download/logq-darwin-amd64 -o logq
+chmod +x logq
+sudo mv logq /usr/local/bin/
+
+# For Apple Silicon Macs (M1/M2)
+curl -L https://github.com/statstream/logq/releases/latest/download/logq-darwin-arm64 -o logq
+chmod +x logq
+sudo mv logq /usr/local/bin/
+```
+
+#### Windows
+
+Download `logq-windows-amd64.exe` (64-bit) or `logq-windows-386.exe` (32-bit) from the releases page and add it to your PATH.
+
+### Build from Source
+
 ### Prerequisites
 
 - Go 1.24+ (automatically installed if needed)
@@ -22,7 +60,7 @@ A high-performance command-line tool for filtering JSON log files by time range 
 ### Build from source
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/statstream/logq.git
 cd logq
 go build -o logq main.go
 ```
