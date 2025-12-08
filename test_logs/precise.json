@@ -17,4 +17,15 @@
     "timestamp": "2025-12-03T02:40:08.674713717Z",
     "level": "warn",
     "message": "test message 4"
-}
+}{"timestamp": "2025-12-08T12:00:00.123456789Z", "level": "info", "message": "new test message"}
+{"timestamp": "2025-12-08T12:01:00.123456789Z", "level": "error", "message": "new error message"}
+{"timestamp": "2025-12-08T12:05:00.123456789Z", "level": "warn", "message": "syntax highlighting test"}
+{"timestamp": "2025-12-08T12:06:00.123456789Z", "level": "debug", "count": 42, "enabled": true, "metadata": null, "tags": ["important", "test"]}
+{"timestamp": "2025-12-08T12:10:00.123456789Z", "level": "info", "message": "tail test with colorjson", "user": "admin"}
+{"timestamp": "2025-12-08T12:11:00.123456789Z", "level": "error", "message": "critical error in tail mode", "severity": "high"}
+{"timestamp": "2025-12-08T12:12:00.123456789Z", "level": "info", "message": "this should not appear due to error filter"}
+{"timestamp": "2025-12-08T12:13:00.123456789Z", "level": "error", "message": "another error for tail test", "code": 500}
+{"timestamp": "2025-12-08T12:14:00.123456789Z", "level": "error", "message": "colorjson tail test", "priority": "urgent"}
+{"timestamp": "2025-12-08T12:15:00.123456789Z", "level": "info", "message": "testing tail colorjson", "count": 123, "active": true}
+{"timestamp": "2025-12-08T12:16:00.123456789Z", "level": "warn", "message": "high count warning", "count": 456, "metadata": {"source": "system", "enabled": false}}
+{"timestamp": "2025-12-08T12:17:00.123456789Z", "level": "debug", "message": "no highlighting test", "array": [1, 2, 3]}

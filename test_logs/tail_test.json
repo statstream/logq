@@ -1,0 +1,19 @@
+{
+    "timestamp": "2025-12-08T12:00:00.123456789Z",
+    "level": "info",
+    "message": "initial log"
+}{
+    "timestamp": "2025-12-08T12:01:00.123456789Z",
+    "level": "error",
+    "message": "new error message"
+}
+{
+    "timestamp": "2025-12-08T12:02:00.123456789Z",
+    "level": "info",
+    "message": "info message should not show"
+}
+{
+    "timestamp": "2025-12-08T12:03:00.123456789Z",
+    "level": "error",
+    "message": "another error message"
+}

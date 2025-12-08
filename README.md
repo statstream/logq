@@ -12,6 +12,7 @@ A high-performance command-line tool for filtering JSON log files by time range 
 - **📁 Bulk processing** - Concurrent processing of multiple log files
 - **💾 Memory efficient** - Minimal RAM usage even with large log files
 - **🎯 Flexible time formats** - Supports various input time formats for convenience
+- **📡 Real-time tail mode** - Monitor folder for new log entries with live filtering
 
 ## Installation
 
@@ -103,18 +104,32 @@ go build -o logq main.go
 ./logq --folder /path/to/logs --start "2025-12-03T02:30:00Z" --end "2025-12-03T03:30:00Z" --timezone "Asia/Tokyo"
 ```
 
+### Real-time Tail Mode
+
+```bash
+# Monitor folder for new log entries
+./logq --folder /path/to/logs --tail
+
+# Monitor with jq filter - only show errors
+./logq --folder /path/to/logs --tail --query '.level == "error"'
+
+# Monitor with complex filter
+./logq --folder /path/to/logs --tail --query '.level == "error" and (.message | contains("timeout"))'
+```
+
 ## Command Line Options
 
 ```
-Usage: logq --folder <path> --start <iso_time> --end <iso_time>
+Usage: logq --folder <path> [--start <iso_time> --end <iso_time>] [--tail] [--query <jq_expr>]
+   or: logq --folder <path> --tail [--query <jq_expr>]
 
 Options:
   -folder string
         Path to the folder containing JSON logs (required)
   -start string
-        Start time (required) (e.g., 2025-12-03T02:30:08.674713717Z)
+        Start time (required for search mode) (e.g., 2025-12-03T02:30:08.674713717Z)
   -end string
-        End time (required) (e.g., 2025-12-03T03:30:08.674713717Z)
+        End time (required for search mode) (e.g., 2025-12-03T03:30:08.674713717Z)
   -field string
         The JSON field name for the timestamp (default "timestamp")
   -query string
@@ -122,6 +137,8 @@ Options:
   -timezone string
         Timezone for start and end times (default "UTC")
         Examples: 'America/New_York', 'Asia/Tokyo', 'Europe/London'
+  -tail
+        Tail mode: monitor folder for new log entries (ignores start/end time)
 ```
 
 ## Supported Time Formats
